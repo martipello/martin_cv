@@ -14,6 +14,7 @@ class ProjectInfo {
     this.playStoreUrl,
     this.appStoreUrl,
     this.company,
+    this.unavailableNote,
   });
 
   final String name;
@@ -27,6 +28,10 @@ class ProjectInfo {
   final String? websiteUrl;
   final String? playStoreUrl;
   final String? appStoreUrl;
+
+  /// Shown in place of store/website links when the app isn't currently
+  /// available (e.g. temporarily pulled from the stores).
+  final String? unavailableNote;
 
   /// Employer this was built for. Null for personal/independent projects —
   /// set only for professional work, where it's shown as a "Built at X" badge.
@@ -60,9 +65,7 @@ const kPersonalProjects = [
     primaryColor: Color(0xff2E7D32),
     techTags: ['Flutter', 'Dart', 'Firebase', 'RevenueCat', 'go_router', 'get_it'],
     platforms: ['iOS', 'Android', 'Web'],
-    websiteUrl: 'https://www.pitch-in.co.uk/',
-    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sealable.pitch_in',
-    appStoreUrl: 'https://apps.apple.com/gb/app/pitchin-football-team-hub/id6769832882',
+    unavailableNote: "Temporarily unavailable in the stores. It'll be back.",
   ),
   ProjectInfo(
     name: 'PokeApp',
@@ -117,6 +120,27 @@ const kPersonalProjects = [
     platforms: ['Android', 'Web'],
     websiteUrl: 'https://simpleaac.co.uk/',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sealstudios.simple_aac',
+  ),
+  ProjectInfo(
+    name: 'TikTalk',
+    tagline: 'Stopwatch & interval timer with voice announcements',
+    description:
+        'A free, no-ads stopwatch and interval timer that speaks lap times and countdowns out loud, '
+        'so you never have to glance at your screen mid-rep, mid-lap, or mid-rest. Vibe-coded end to '
+        'end and free forever.',
+    fullDescription:
+        'TikTalk is a free stopwatch and interval timer built for Android and the web using Flutter, '
+        'with no ads, no subscriptions, and no account required.\n\n'
+        'Features: stopwatch with lap splits · countdown/interval timer for structured workouts and '
+        'rest periods · spoken voice announcements via flutter_tts so lap times and countdowns can be '
+        'heard without looking at the screen · lap and run history stored locally with sqflite · light '
+        'and dark themes with configurable dial accent colours and face styles.\n\n'
+        'Architecture: flutter_riverpod with riverpod_generator for state management, freezed for '
+        'immutable models, go_router for navigation, and flex_color_scheme for theming.',
+    imagePath: 'assets/images/tik_talk_icon.png',
+    primaryColor: Color(0xff000000),
+    techTags: ['Flutter', 'Dart', 'Riverpod', 'sqflite', 'go_router'],
+    platforms: ['Android', 'Web'],
   ),
 ];
 

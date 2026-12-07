@@ -317,43 +317,66 @@ class _ProjectCardState extends State<_ProjectCard> {
                 .toList(),
           ),
           const SizedBox(height: 20),
-          // Links
-          Wrap(
-            spacing: 10,
-            runSpacing: 10,
-            children: [
-              if (project.websiteUrl != null)
-                FilledButton.icon(
-                  icon: const Icon(Icons.language_rounded, size: 17),
-                  label: const Text('Website'),
-                  style: FilledButton.styleFrom(
-                    backgroundColor: primary,
-                    foregroundColor: Colors.white,
+          if (project.unavailableNote != null)
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(
+                color: primary.withValues(alpha: 0.08),
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(Icons.info_outline_rounded, size: 16, color: primary),
+                  const SizedBox(width: 8),
+                  Text(
+                    project.unavailableNote!,
+                    style: context.text.bodyMedium?.copyWith(
+                      color: primary,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
-                  onPressed: () => launchUrlString(project.websiteUrl!),
-                ),
-              if (project.playStoreUrl != null)
-                OutlinedButton.icon(
-                  icon: const Icon(Icons.android_rounded, size: 17),
-                  label: const Text('Play Store'),
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: primary,
-                    side: BorderSide(color: primary.withValues(alpha: 0.6)),
+                ],
+              ),
+            )
+          else
+            // Links
+            Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                if (project.websiteUrl != null)
+                  FilledButton.icon(
+                    icon: const Icon(Icons.language_rounded, size: 17),
+                    label: const Text('Website'),
+                    style: FilledButton.styleFrom(
+                      backgroundColor: primary,
+                      foregroundColor: Colors.white,
+                    ),
+                    onPressed: () => launchUrlString(project.websiteUrl!),
                   ),
-                  onPressed: () => launchUrlString(project.playStoreUrl!),
-                ),
-              if (project.appStoreUrl != null)
-                OutlinedButton.icon(
-                  icon: const Icon(Icons.apple_rounded, size: 17),
-                  label: const Text('App Store'),
-                  style: OutlinedButton.styleFrom(
-                    foregroundColor: primary,
-                    side: BorderSide(color: primary.withValues(alpha: 0.6)),
+                if (project.playStoreUrl != null)
+                  OutlinedButton.icon(
+                    icon: const Icon(Icons.android_rounded, size: 17),
+                    label: const Text('Play Store'),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: primary,
+                      side: BorderSide(color: primary.withValues(alpha: 0.6)),
+                    ),
+                    onPressed: () => launchUrlString(project.playStoreUrl!),
                   ),
-                  onPressed: () => launchUrlString(project.appStoreUrl!),
-                ),
-            ],
-          ),
+                if (project.appStoreUrl != null)
+                  OutlinedButton.icon(
+                    icon: const Icon(Icons.apple_rounded, size: 17),
+                    label: const Text('App Store'),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: primary,
+                      side: BorderSide(color: primary.withValues(alpha: 0.6)),
+                    ),
+                    onPressed: () => launchUrlString(project.appStoreUrl!),
+                  ),
+              ],
+            ),
         ],
       ),
     );
