@@ -40,15 +40,15 @@ class ProjectInfo {
 
 const kPersonalProjects = [
   ProjectInfo(
-    name: 'Pitch-In',
+    name: 'Revsta',
     tagline: 'Team sports management',
     description:
         'A cross-platform sports team management app built from the ground up as co-founder and lead engineer. '
         'Features role-based access for coaches, players and parents, a tactical formations canvas with freehand drawing, '
         'event coordination, in-app purchases via RevenueCat, and a fully automated CI/CD pipeline.',
     fullDescription:
-        'Pitch-In is a cross-platform sports team management app built from the ground up as co-founder and lead engineer, '
-        'predating widespread AI tooling.\n\n'
+        'Revsta (formerly Pitch-In) is a cross-platform sports team management app built from the ground up as '
+        'co-founder and lead engineer, predating widespread AI tooling.\n\n'
         'Architecture: Modular monorepo using a base feature pattern — each feature is an isolated Dart package with its '
         'own models, repositories, ViewModels, and UI, consumed by the shell app. The reactive data layer uses RxDart '
         'BehaviorSubjects and event buses to compose streams across feature boundaries. get_it wires dependencies across '
@@ -61,11 +61,13 @@ const kPersonalProjects = [
         'in-app cropping · GDPR-compliant account deletion · version/update service.\n\n'
         'CI/CD: 3-stage Codemagic pipeline with secrets management, signed builds, and automated distribution. '
         'Two flavours (dev/prod) with separate Firebase configs and icons. All app icons designed in-house.',
-    imagePath: 'assets/images/pitch_in_icon.png',
-    primaryColor: Color(0xff2E7D32),
+    imagePath: 'assets/images/revsta_icon.png',
+    primaryColor: Color(0xffE53935),
     techTags: ['Flutter', 'Dart', 'Firebase', 'RevenueCat', 'go_router', 'get_it'],
     platforms: ['iOS', 'Android', 'Web'],
-    unavailableNote: "Temporarily unavailable in the stores. It'll be back.",
+    websiteUrl: 'https://www.revsta.co.uk/',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sealable.pitch_in',
+    appStoreUrl: 'https://apps.apple.com/gb/app/pitchin-football-team-hub/id6769832882',
   ),
   ProjectInfo(
     name: 'PokeApp',
