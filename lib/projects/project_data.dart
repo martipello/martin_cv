@@ -65,7 +65,7 @@ const kPersonalProjects = [
     primaryColor: Color(0xffE53935),
     techTags: ['Flutter', 'Dart', 'Firebase', 'RevenueCat', 'go_router', 'get_it'],
     platforms: ['iOS', 'Android', 'Web'],
-    websiteUrl: 'https://www.revsta.co.uk/',
+    websiteUrl: 'https://app.revsta.co.uk/',
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sealable.pitch_in',
     appStoreUrl: 'https://apps.apple.com/gb/app/pitchin-football-team-hub/id6769832882',
   ),
