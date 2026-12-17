@@ -62,7 +62,7 @@ const kPersonalProjects = [
         'CI/CD: 3-stage Codemagic pipeline with secrets management, signed builds, and automated distribution. '
         'Two flavours (dev/prod) with separate Firebase configs and icons. All app icons designed in-house.',
     imagePath: 'assets/images/revsta_icon.png',
-    primaryColor: Color(0xffE53935),
+    primaryColor: Color(0xffF57C00),
     techTags: ['Flutter', 'Dart', 'Firebase', 'RevenueCat', 'go_router', 'get_it'],
     platforms: ['iOS', 'Android', 'Web'],
     websiteUrl: 'https://app.revsta.co.uk/',
