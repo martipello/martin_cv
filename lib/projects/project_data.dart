@@ -143,6 +143,8 @@ const kPersonalProjects = [
     primaryColor: Color(0xff000000),
     techTags: ['Flutter', 'Dart', 'Riverpod', 'sqflite', 'go_router'],
     platforms: ['Android', 'Web'],
+    websiteUrl: 'https://martipello.github.io/tik_talk/#/timer',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.sealstudios.tik_talk',
   ),
 ];
 
