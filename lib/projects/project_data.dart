@@ -140,7 +140,7 @@ const kPersonalProjects = [
         'Architecture: flutter_riverpod with riverpod_generator for state management, freezed for '
         'immutable models, go_router for navigation, and flex_color_scheme for theming.',
     imagePath: 'assets/images/tik_talk_icon.png',
-    primaryColor: Color(0xff000000),
+    primaryColor: Color(0xff00BCD4),
     techTags: ['Flutter', 'Dart', 'Riverpod', 'sqflite', 'go_router'],
     platforms: ['Android', 'Web'],
     websiteUrl: 'https://martipello.github.io/tik_talk/#/timer',
